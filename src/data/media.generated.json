@@ -1,0 +1,381 @@
+{
+  "preussen-app": {
+    "icon": "media/preussen-app/icon.webp",
+    "images": [
+      {
+        "src": "media/preussen-app/01-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      },
+      {
+        "src": "media/preussen-app/02-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      },
+      {
+        "src": "media/preussen-app/03-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      },
+      {
+        "src": "media/preussen-app/04-video.webp",
+        "kind": "video",
+        "width": 1100,
+        "height": 640
+      }
+    ]
+  },
+  "preussen-game": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/preussen-game/01-video.webp",
+        "kind": "video",
+        "width": 1100,
+        "height": 624
+      }
+    ]
+  },
+  "vyonic": {
+    "icon": "media/vyonic/icon.webp",
+    "images": [
+      {
+        "src": "media/vyonic/01-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      },
+      {
+        "src": "media/vyonic/02-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      },
+      {
+        "src": "media/vyonic/03-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      },
+      {
+        "src": "media/vyonic/04-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      }
+    ]
+  },
+  "preussen-web": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/preussen-web/01-screen.webp",
+        "kind": "screen",
+        "width": 1100,
+        "height": 688
+      },
+      {
+        "src": "media/preussen-web/02-screen.webp",
+        "kind": "screen",
+        "width": 430,
+        "height": 900
+      }
+    ]
+  },
+  "hintkit": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/hintkit/01-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      },
+      {
+        "src": "media/hintkit/02-screen.webp",
+        "kind": "screen",
+        "width": 506,
+        "height": 1100
+      }
+    ]
+  },
+  "ar-shape": {
+    "icon": "media/ar-shape/icon.webp",
+    "images": [
+      {
+        "src": "media/ar-shape/01-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/ar-shape/02-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/ar-shape/03-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/ar-shape/04-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/ar-shape/05-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      }
+    ]
+  },
+  "gnome": {
+    "icon": "media/gnome/icon.webp",
+    "images": [
+      {
+        "src": "media/gnome/01-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/gnome/02-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/gnome/03-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/gnome/04-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/gnome/05-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/gnome/06-art.webp",
+        "kind": "art",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "src": "media/gnome/07-art.webp",
+        "kind": "art",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "ear-postcard": {
+    "icon": "media/ear-postcard/icon.webp",
+    "images": [
+      {
+        "src": "media/ear-postcard/01-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/ear-postcard/02-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/ear-postcard/03-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/ear-postcard/04-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/ear-postcard/05-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      }
+    ]
+  },
+  "math-kids": {
+    "icon": "media/math-kids/icon.webp",
+    "images": [
+      {
+        "src": "media/math-kids/01-screen.webp",
+        "kind": "screen",
+        "width": 508,
+        "height": 1100
+      },
+      {
+        "src": "media/math-kids/02-screen.webp",
+        "kind": "screen",
+        "width": 508,
+        "height": 1100
+      },
+      {
+        "src": "media/math-kids/03-screen.webp",
+        "kind": "screen",
+        "width": 508,
+        "height": 1100
+      },
+      {
+        "src": "media/math-kids/04-screen.webp",
+        "kind": "screen",
+        "width": 508,
+        "height": 1100
+      }
+    ]
+  },
+  "hayyim21": {
+    "icon": "media/hayyim21/icon.webp",
+    "images": [
+      {
+        "src": "media/hayyim21/01-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/hayyim21/02-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/hayyim21/03-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/hayyim21/04-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/hayyim21/05-art.webp",
+        "kind": "art",
+        "width": 874,
+        "height": 1100
+      }
+    ]
+  },
+  "synagogues": {
+    "icon": "media/synagogues/icon.webp",
+    "images": [
+      {
+        "src": "media/synagogues/01-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/synagogues/02-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/synagogues/03-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      },
+      {
+        "src": "media/synagogues/04-screen.webp",
+        "kind": "screen",
+        "width": 600,
+        "height": 1067
+      }
+    ]
+  },
+  "messenger": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/messenger/01-video.webp",
+        "kind": "video",
+        "width": 719,
+        "height": 720
+      }
+    ]
+  },
+  "ml": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/ml/01-video.webp",
+        "kind": "video",
+        "width": 1100,
+        "height": 697
+      }
+    ]
+  },
+  "space-range": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/space-range/01-video.webp",
+        "kind": "video",
+        "width": 1100,
+        "height": 669
+      }
+    ]
+  },
+  "wildfires": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/wildfires/01-video.webp",
+        "kind": "video",
+        "width": 1100,
+        "height": 619
+      }
+    ]
+  },
+  "numbers": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/numbers/01-video.webp",
+        "kind": "video",
+        "width": 1100,
+        "height": 673
+      }
+    ]
+  },
+  "cirque": {
+    "icon": null,
+    "images": [
+      {
+        "src": "media/cirque/01-video.webp",
+        "kind": "video",
+        "width": 480,
+        "height": 480
+      }
+    ]
+  }
+}
